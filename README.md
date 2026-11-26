@@ -48,6 +48,4 @@ Then open `http://localhost:8000` in your browser.
 
 ## Author
 
-Nikhil Khatri — BTech CSE (Full Stack), 3rd Semester, Bennett University
-
-Full Stack Project
+Nikhil Khatri — BTech CSE, Bennett University
