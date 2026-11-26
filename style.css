@@ -1,0 +1,176 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f3f6fb;
+  color: #1d2939;
+  font-family: Arial, sans-serif;
+}
+
+.topbar {
+  background: #172554;
+  color: white;
+  padding: 24px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topbar h1 {
+  margin: 0 0 6px;
+}
+
+.topbar p {
+  margin: 0;
+  color: #c7d2fe;
+}
+
+.container {
+  max-width: 1050px;
+  margin: 28px auto;
+  padding: 0 18px;
+}
+
+.welcome {
+  padding: 24px 4px;
+}
+
+.welcome h2 {
+  font-size: 30px;
+}
+
+.welcome p {
+  color: #667085;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 16px 0;
+}
+
+.tab {
+  border: 0;
+  padding: 11px 18px;
+  border-radius: 9px;
+  background: #e4e9f2;
+  cursor: pointer;
+}
+
+.tab.active {
+  background: #2563eb;
+  color: white;
+}
+
+.panel {
+  display: none;
+}
+
+.panel.active {
+  display: block;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin: 16px 0;
+}
+
+.stat, .card {
+  background: white;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 3px 14px #1018280c;
+}
+
+.stat strong {
+  display: block;
+  font-size: 28px;
+  margin-top: 10px;
+}
+
+.card {
+  margin: 14px 0;
+}
+
+.entry {
+  display: flex;
+  gap: 10px;
+  margin: 16px 0;
+}
+
+.entry input, .entry select {
+  min-width: 0;
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #d0d5dd;
+  border-radius: 8px;
+}
+
+.entry button {
+  border: 0;
+  border-radius: 8px;
+  padding: 12px 18px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.items {
+  list-style: none;
+  padding: 0;
+}
+
+.items li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 4px;
+  border-bottom: 1px solid #eaecf0;
+}
+
+.items li span {
+  flex: 1;
+}
+
+.items li.done span {
+  text-decoration: line-through;
+  color: #98a2b3;
+}
+
+.items button {
+  border: 0;
+  background: #fee4e2;
+  color: #b42318;
+  padding: 7px 10px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  color: #98a2b3;
+  padding: 30px 0;
+}
+
+@media(max-width:700px) {
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .entry {
+    flex-wrap: wrap;
+  }
+
+  .entry input, .entry select {
+    flex-basis: 100%;
+  }
+
+  .topbar {
+    display: block;
+  }
+}

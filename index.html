@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyLife Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>MyLife Tracker</h1>
+      <p>Your personal life management dashboard</p>
+    </div>
+    <span id="today"></span>
+  </header>
+
+  <main class="container">
+    <section class="welcome">
+      <h2>Take control of your day.</h2>
+      <p>Organise tasks, build habits and track expenses.</p>
+    </section>
+
+    <nav class="tabs">
+      <button class="tab active" data-target="dashboard">Dashboard</button>
+      <button class="tab" data-target="tasks">Tasks</button>
+      <button class="tab" data-target="habits">Habits</button>
+      <button class="tab" data-target="expenses">Expenses</button>
+    </nav>
+
+    <section id="dashboard" class="panel active">
+      <div class="stats">
+        <article class="stat">Total Tasks<strong id="taskCount">0</strong></article>
+        <article class="stat">Completed<strong id="doneCount">0</strong></article>
+        <article class="stat">Habits Today<strong id="habitCount">0</strong></article>
+        <article class="stat">Expenses<strong id="expenseTotal">₹0</strong></article>
+      </div>
+      <div class="card">
+        <h3>Quick Overview</h3>
+        <p id="overview">Your progress will appear here.</p>
+      </div>
+    </section>
+
+    <section id="tasks" class="panel">
+      <div class="card">
+        <h2>Task Tracker</h2>
+        <form id="taskForm" class="entry">
+          <input id="taskInput" placeholder="Enter a task..." required>
+          <button>Add Task</button>
+        </form>
+        <ul id="taskList" class="items"></ul>
+      </div>
+    </section>
+
+    <section id="habits" class="panel">
+      <div class="card">
+        <h2>Habit Tracker</h2>
+        <form id="habitForm" class="entry">
+          <input id="habitInput" placeholder="Enter a habit..." required>
+          <button>Add Habit</button>
+        </form>
+        <ul id="habitList" class="items"></ul>
+      </div>
+    </section>
+
+    <section id="expenses" class="panel">
+      <div class="card">
+        <h2>Expense Tracker</h2>
+        <form id="expenseForm" class="entry">
+          <input id="expenseTitle" placeholder="Expense name" required>
+          <input id="expenseAmount" type="number" min="0.01" step="0.01" placeholder="Amount ₹" required>
+          <select id="expenseCategory">
+            <option>Food</option>
+            <option>Travel</option>
+            <option>Shopping</option>
+            <option>Bills</option>
+            <option>Other</option>
+          </select>
+          <button>Add Expense</button>
+        </form>
+        <ul id="expenseList" class="items"></ul>
+      </div>
+    </section>
+
+    <footer>MyLife Tracker | Personal Life Management Application</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
